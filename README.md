@@ -21,7 +21,7 @@ I'm building a solid foundation in ML, from the math up, with the long-term goal
 
 ### 🏆 Highlights
 - Competed in **Campor × BUILD Hackathon 2026** at Ericsson, on a *Data Storage Optimization* challenge
-- Grade A in Data Structures & Algorithms, Object-Oriented Programming, Software Engineering and Multivariable Calculus
+- Grade A in Data Structures & Algorithms, Object-Oriented Programming and Multivariable Calculus
 
 ### 🛠️ Tech stack
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
