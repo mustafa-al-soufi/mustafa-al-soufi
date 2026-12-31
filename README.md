@@ -1,6 +1,8 @@
+
 # Hi, I'm Mustafa 👋
 
 **AI & Machine Learning engineering student** (Civilingenjör, year 2) at [Blekinge Institute of Technology](https://www.bth.se), Sweden.
+
 I'm building a solid foundation in ML, from the math up, with the long-term goal of working as an **AI Engineer / AI Researcher**.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-mustafaalsoufi-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mustafaalsoufi)
@@ -8,8 +10,8 @@ I'm building a solid foundation in ML, from the math up, with the long-term goal
 ---
 
 ### 🔭 What I'm working on
-- **Machine learning, theory first**: Machine Learning Specialization ✅ → Deep Learning Specialization (in progress) → *Hands-On ML* → Karpathy's *Zero to Hero*
-- **Kaggle projects**: end-to-end pipelines with proper validation, no data leakage, and clean `src/` structure
+- **AI & Machine Learning roadmap**: Machine Learning Specialization ✅ → Deep Learning Specialization ✅ → Hands-On ML (PyTorch) → Karpathy's *Zero to Hero* → Hugging Face LLM Course → RAG, MCP & AI Agents → MLOps
+- **Practical AI/ML projects**: implementing models from scratch and building end-to-end machine learning pipelines
 - **Reading papers**: *Attention Is All You Need*, ResNet, AlexNet
 
 ### 📌 Featured projects
@@ -20,6 +22,8 @@ I'm building a solid foundation in ML, from the math up, with the long-term goal
 | [Karlskrona Transit](https://github.com/mustafa-al-soufi/PA1484-Group-7) | Public transport display on an ESP32-S3 touchscreen: live departures, stop search and journey planning via Trafiklab APIs. I was project lead and device owner in a 5-person Scrum team | MicroPython · LVGL · REST APIs |
 
 ### 🏆 Highlights
+- Completed the **Machine Learning Specialization** – DeepLearning.AI & Stanford Online
+- Completed the **Deep Learning Specialization** – DeepLearning.AI
 - Competed in **Campor × BUILD Hackathon 2026** at Ericsson, on a *Data Storage Optimization* challenge
 - Grade A in Data Structures & Algorithms, Object-Oriented Programming and Multivariable Calculus
 
