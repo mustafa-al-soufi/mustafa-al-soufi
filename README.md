@@ -10,7 +10,7 @@ I'm building a solid foundation in ML, from the math up, with the long-term goal
 ---
 
 ### 🔭 What I'm working on
-- **AI & Machine Learning roadmap**: Machine Learning Specialization ✅ → Deep Learning Specialization ✅ → Hands-On ML (PyTorch, in progress) → Karpathy's *Zero to Hero* → Hugging Face LLM Course → RAG, MCP & AI Agents → MLOps
+- **AI & Machine Learning roadmap**: Machine Learning Specialization ✅ → Deep Learning Specialization ✅ → Hands-On ML (PyTorch) – in progress → Karpathy's *Zero to Hero* → Hugging Face LLM Course → RAG, MCP & AI Agents → MLOps
 - **Practical AI/ML projects**: implementing models from scratch and building end-to-end machine learning pipelines
 - **Reading papers**: *Attention Is All You Need*, ResNet, AlexNet
 
